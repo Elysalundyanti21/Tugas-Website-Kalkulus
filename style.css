@@ -1,0 +1,670 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+    background:linear-gradient(135deg,#4fa8f7,#8fd3ff,#ffffff);
+    color:#333;
+    line-height:1.7;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+nav{
+    width:100%;
+    background:#4fa8f7;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:fixed;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+
+.logo{
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#d9edff;
+}
+
+/* ===========================
+   HOME
+=========================== */
+
+.home{
+   min-height:100vh;
+    background:transparent;
+    flex-direction:column;
+    justify-content:space-between;
+    align-items:center;
+    padding-top:80px;
+}
+
+.hero{
+     max-width:850px;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:55px;
+    color:#ffffff;
+    font-weight:700;
+    margin-bottom:10px;
+
+    overflow:hidden;
+    white-space:nowrap;
+    border-right:4px solid #ffd54f;
+
+    width:0;
+    animation:
+        mengetik 4s steps(20,end) forwards,
+        kursor 0.8s infinite;
+}
+
+.hero h2{
+    color:#ffffff;
+    margin-bottom:20px;
+}
+
+.hero p{
+    color:white;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.btn,
+button{
+    background:#4fa8f7;
+    color:white;
+    border:none;
+    padding:13px 30px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+    font-size:16px;
+}
+
+.btn{
+    text-decoration:none;
+}
+
+button:hover,
+.btn:hover{
+    background:#2c83d3;
+    transform:scale(1.05);
+}
+
+/* ===========================
+   SECTION
+=========================== */
+
+section{
+    padding:100px 10%;
+}
+
+section h2{
+    text-align:center;
+    color:#4fa8f7;
+    margin-bottom:35px;
+    font-size:35px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+
+    position:relative;
+    z-index:2;
+    overflow:hidden;
+}
+
+.card h3{
+    color:#4fa8f7;
+    margin-bottom:20px;
+}
+.card::before{
+
+content:"";
+
+position:absolute;
+
+top:-150%;
+
+left:-150%;
+
+width:300%;
+
+height:300%;
+
+background:linear-gradient(
+45deg,
+transparent,
+rgba(255,255,255,.4),
+transparent
+);
+
+transform:rotate(30deg);
+
+transition:.8s;
+
+}
+
+.card:hover::before{
+
+left:100%;
+
+top:100%;
+
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+table{
+    width:100%;
+}
+
+table td{
+    padding:10px;
+    border-bottom:1px solid #ddd;
+}
+
+/* ===========================
+   LIST
+=========================== */
+
+ul{
+    margin-left:20px;
+}
+
+ul li{
+    margin:8px 0;
+}
+
+/* ===========================
+   INPUT
+=========================== */
+
+input{
+    width:100%;
+    padding:12px;
+    border:2px solid #d9d9d9;
+    border-radius:8px;
+    margin-top:8px;
+    margin-bottom:20px;
+    outline:none;
+    transition:.3s;
+}
+
+input:focus{
+    border-color:#4fa8f7;
+}
+
+/* ===========================
+   HASIL
+=========================== */
+
+#hasil,
+#langkah,
+#hasilJawaban,
+#pembahasan,
+#isiMateri{
+    margin-top:20px;
+    padding:20px;
+    background:#eef7ff;
+    border-left:5px solid #4fa8f7;
+    border-radius:10px;
+}
+
+/* ===========================
+   REFERENSI
+=========================== */
+
+ol li{
+    margin-bottom:15px;
+}
+
+a{
+    color:#0077cc;
+}
+
+a:hover{
+    color:#004f99;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    width:100%;
+    background:#4fa8f7;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#d9d9d9;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#4fa8f7;
+    border-radius:10px;
+}
+
+/* ===========================
+   ANIMASI
+=========================== */
+
+.card{
+    animation:muncul .8s ease;
+}
+
+@keyframes muncul{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+nav{
+
+flex-direction:column;
+
+}
+
+nav ul{
+
+flex-direction:column;
+margin-top:15px;
+
+}
+
+nav ul li{
+
+margin:10px 0;
+
+}
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+.hero h2{
+
+font-size:24px;
+
+}
+
+section{
+
+padding:90px 20px;
+
+}
+
+button{
+
+width:100%;
+margin-top:10px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.logo{
+
+font-size:20px;
+
+}
+
+.hero h1{
+
+font-size:30px;
+
+}
+
+.hero p{
+
+font-size:15px;
+
+}
+
+section h2{
+
+font-size:28px;
+
+}
+
+.card{
+
+padding:20px;
+
+}
+
+}
+/* ===========================
+   HALAMAN
+=========================== */
+
+section{
+    display:none;
+    min-height:100vh;
+    padding:100px 10%;
+    position:relative;
+    z-index:2;
+}
+
+section.active{
+    display:block;
+}
+#home.active{
+    display:flex;
+}
+
+/* =====================================
+   BACKGROUND SIMBOL MATEMATIKA
+===================================== */
+
+.math-background{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:1;
+}
+
+.math-background span{
+    position:absolute;
+    bottom:-100px;
+    font-size:40px;
+    font-weight:bold;
+    animation:melayang linear infinite;
+    text-shadow:0 0 10px currentColor;
+}
+
+/* Posisi dan warna */
+
+.math-background span:nth-child(1){
+left:5%;
+animation-duration:18s;
+font-size:60px;
+color:#ff4d4d;
+}
+
+.math-background span:nth-child(2){
+left:15%;
+animation-duration:22s;
+font-size:50px;
+color:#ff9800;
+}
+
+.math-background span:nth-child(3){
+left:28%;
+animation-duration:20s;
+font-size:55px;
+color:#ffd600;
+}
+
+.math-background span:nth-child(4){
+left:40%;
+animation-duration:17s;
+color:#4caf50;
+}
+
+.math-background span:nth-child(5){
+left:52%;
+animation-duration:25s;
+color:#00bcd4;
+}
+
+.math-background span:nth-child(6){
+left:63%;
+animation-duration:19s;
+font-size:55px;
+color:#3f51b5;
+}
+
+.math-background span:nth-child(7){
+left:72%;
+animation-duration:23s;
+color:#9c27b0;
+}
+
+.math-background span:nth-child(8){
+left:80%;
+animation-duration:21s;
+color:#e91e63;
+}
+
+.math-background span:nth-child(9){
+left:88%;
+animation-duration:18s;
+color:#795548;
+}
+
+.math-background span:nth-child(10){
+left:95%;
+animation-duration:24s;
+color:#00e676;
+}
+
+.math-background span:nth-child(11){
+left:35%;
+animation-duration:26s;
+color:#ff5722;
+}
+
+.math-background span:nth-child(12){
+left:60%;
+animation-duration:27s;
+color:#2196f3;
+}
+
+@keyframes melayang{
+
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:0;
+}
+
+15%{
+opacity:0.5;
+}
+
+85%{
+opacity:0.5;
+}
+
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+
+}
+/* =====================================
+   JUDUL MODERN
+===================================== */
+
+.judul-home{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    margin-bottom:20px;
+
+}
+
+.typing{
+    display:inline-block;
+    overflow:hidden;
+    white-space:nowrap;
+
+    width:0;
+
+    border-right:3px solid #ffffff;
+
+    font-size:58px;
+    font-weight:700;
+    color:#ffffff;
+
+    animation:
+        mengetik 3s steps(22,end) forwards,
+        kursor .8s infinite;
+}
+
+/* Efek mengetik */
+
+@keyframes mengetik{
+
+from{
+
+width:0;
+
+}
+
+to{
+
+width:100%;
+
+}
+
+}
+
+/* Kursor */
+
+@keyframes kursor{
+
+50%{
+
+border-color:transparent;
+
+}
+
+}
+
+/* Bintang */
+
+.sparkle{
+
+font-size:35px;
+
+animation:bintang 1.5s infinite alternate;
+
+}
+
+.sparkle:nth-child(1){
+
+color:#ffd700;
+
+}
+
+.sparkle:nth-child(3){
+
+color:#00e5ff;
+
+}
+
+@keyframes bintang{
+
+0%{
+
+transform:scale(1) rotate(0deg);
+
+opacity:.6;
+
+}
+
+100%{
+
+transform:scale(1.5) rotate(25deg);
+
+opacity:1;
+
+}
+
+}
+.typing{
+    position:relative;
+}

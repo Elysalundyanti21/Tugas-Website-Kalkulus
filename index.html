@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kalkulator Fungsi | Bab 12 Fungsi, Komposisi Fungsi, dan Fungsi Invers</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= BACKGROUND SIMBOL MATEMATIKA ================= -->
+
+<div class="math-background">
+
+    <span>√</span>
+    <span>π</span>
+    <span>∑</span>
+    <span>∞</span>
+    <span>∫</span>
+    <span>x²</span>
+    <span>ƒ(x)</span>
+    <span>Δ</span>
+    <span>θ</span>
+    <span>÷</span>
+    <span>+</span>
+    <span>−</span>
+
+</div>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+    <div class="logo">
+        <i class="fa-solid fa-square-root-variable"></i>
+        Kalkulator Fungsi
+    </div>
+
+    <ul>
+       <li><a href="#" onclick="tampilHalaman('home'); return false;">Home</a></li>
+<li><a href="#" onclick="tampilHalaman('profil'); return false;">Profil</a></li>
+<li><a href="#" onclick="tampilHalaman('materi'); return false;">Materi</a></li>
+<li><a href="#" onclick="tampilHalaman('kalkulator'); return false;">Kalkulator</a></li>
+<li><a href="#" onclick="tampilHalaman('latihan'); return false;">Latihan Soal</a></li>
+<li><a href="#" onclick="tampilHalaman('referensi'); return false;">Referensi</a></li>
+
+
+
+    </ul>
+
+</nav>
+
+<!-- ================= HOME ================= -->
+
+<section id="home" class="home">
+
+<div class="judul-home">
+
+    <span class="sparkle">✨</span>
+
+    <h1 class="typing">
+        KALKULATOR FUNGSI
+    </h1>
+
+    <span class="sparkle">⭐</span>
+
+</div>
+
+<h2>Perhitungan Fungsi</h2>
+
+<p>
+
+Website pembelajaran interaktif mengenai
+Bab 12 Fungsi, Komposisi Fungsi, dan Fungsi Invers.
+Website ini dilengkapi dengan materi lengkap,
+kalkulator fungsi, latihan soal, pembahasan,
+dan referensi.
+
+</p>
+
+<a href="#" class="btn" onclick="tampilHalaman('materi'); return false;">
+    Mulai Belajar
+</a>
+
+</div>
+<footer>
+
+<p>
+
+© 2026
+
+Kalkulator Kalkulus Khusus Perhitungan Fungsi
+
+<br>
+
+Dibuat oleh
+
+<b>Elysa Lundyanti</b>
+
+</p>
+
+</footer>
+
+</section>
+
+<!-- ================= PROFIL ================= -->
+
+<section id="profil">
+
+<h2>Profil Pengembang</h2>
+
+<div class="card">
+
+<h3>Data Pengembang</h3>
+
+<table>
+
+<tr>
+<td>Nama</td>
+<td>: Elysa Lundyanti</td>
+</tr>
+
+<tr>
+<td>NIM</td>
+<td>: 202557201014</td>
+</tr>
+
+<tr>
+<td>Fakultas</td>
+<td>: Teknik</td>
+</tr>
+
+<tr>
+<td>Jurusan</td>
+<td>: Sistem Informasi</td>
+</tr>
+
+<tr>
+<td>Universitas</td>
+<td>: Universitas Musamus</td>
+</tr>
+
+<tr>
+<td>Dosen Pengampu</td>
+<td>: Dr. Kamariah, S.Pd., M.Pd.</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<!-- ================= MATERI ================= -->
+
+<section id="materi">
+
+<h2>Materi Fungsi</h2>
+
+<div class="card">
+
+<h3>Daftar Materi</h3>
+
+<ul>
+
+<li>Pengertian Fungsi</li>
+
+<li>Relasi dan Fungsi</li>
+
+<li>Domain</li>
+
+<li>Kodomain</li>
+
+<li>Range</li>
+
+<li>Jenis-Jenis Fungsi</li>
+
+<li>Fungsi Linear</li>
+
+<li>Fungsi Kuadrat</li>
+
+<li>Fungsi Polinom</li>
+
+<li>Fungsi Rasional</li>
+
+<li>Fungsi Eksponen</li>
+
+<li>Fungsi Logaritma</li>
+
+<li>Operasi Fungsi</li>
+
+<li>Komposisi Fungsi</li>
+
+<li>Fungsi Invers</li>
+
+<li>Sifat-Sifat Fungsi</li>
+
+<li>Contoh Soal</li>
+
+<li>Pembahasan</li>
+
+<li>Ringkasan Rumus</li>
+
+</ul>
+
+<button onclick="tampilkanMateri()">
+
+Lihat Materi Lengkap
+
+</button>
+
+<div id="isiMateri"></div>
+
+</div>
+
+</section>
+
+<!-- ================= KALKULATOR ================= -->
+
+<section id="kalkulator">
+
+<h2>Kalkulator Fungsi</h2>
+
+<div class="card">
+
+<label>
+
+Masukkan fungsi f(x)
+
+</label>
+
+<input
+type="text"
+id="fungsi"
+placeholder="Contoh : x^2+3*x+1">
+
+<br><br>
+
+<label>
+
+Nilai x
+
+</label>
+
+<input
+type="number"
+id="nilaiX"
+placeholder="Masukkan x">
+
+<br><br>
+
+<button onclick="hitungFungsi()">
+
+Hitung
+
+</button>
+
+<h3>Hasil</h3>
+
+<div id="hasil"></div>
+
+<div id="langkah"></div>
+
+</div>
+
+</section>
+
+<!-- ================= LATIHAN ================= -->
+
+<section id="latihan">
+
+<h2>Latihan Soal</h2>
+
+<div class="card">
+
+<h3 id="nomorSoal">
+
+Soal Nomor 1
+
+</h3>
+
+<p id="soal">
+
+Soal akan ditampilkan melalui JavaScript.
+
+</p>
+
+<div id="pilihan">
+
+</div>
+
+<br>
+
+<button onclick="soalSebelumnya()">
+
+Sebelumnya
+
+</button>
+
+<button onclick="soalBerikutnya()">
+
+Berikutnya
+
+</button>
+
+<h3>Hasil</h3>
+
+<div id="hasilJawaban"></div>
+
+<div id="pembahasan"></div>
+
+<div id="penutupLatihan" style="display:none; text-align:center; margin-top:30px;">
+
+    <h2>🎉 Selamat! 🎉</h2>
+
+    <p>
+        Anda telah menyelesaikan seluruh latihan soal
+        <b>Bab 12 Fungsi, Komposisi Fungsi, dan Fungsi Invers</b>.
+    </p>
+
+    <button onclick="ulangLatihan()">
+        Ulangi Latihan
+    </button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= REFERENSI ================= -->
+
+<section id="referensi">
+
+<h2>Referensi</h2>
+
+<div class="card">
+
+<ol>
+
+<li>
+
+Saptorini, K. 2020.
+<b>Ringkasan Matematika SMA:
+Panduan Lengkap dan Praktis.</b>
+Bekasi: CN&A.
+
+</li>
+
+<br>
+
+<li>
+
+<a href="https://code.visualstudio.com/" target="_blank">
+
+https://code.visualstudio.com/
+
+</a>
+
+</li>
+
+<br>
+
+<li>
+
+Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Republik Indonesia. 2022.
+<b>Matematika untuk SMA/MA Kelas XI Kurikulum Merdeka.</b>
+Jakarta: Pusat Perbukuan Kemendikbudristek (Buku Sekolah Elektronik/BSE).
+
+<br><br>
+
+<a href="https://buku.kemdikbud.go.id/" target="_blank">
+https://buku.kemdikbud.go.id/
+</a>
+
+</li>
+
+</ol>
+
+</div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
